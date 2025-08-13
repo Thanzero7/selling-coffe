@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk - Nusantara Roastworks</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+    <header class="main-header">
+        <!-- Same header as index.html -->
+    </header>
+
+    <main class="product-detail-container">
+        <div class="product-gallery">
+            <div class="main-image">
+                <img src="assets/products/gayo-honey-main.jpg" alt="Kopi Gayo Honey">
+            </div>
+            <div class="thumbnail-grid">
+                <img src="assets/products/gayo-honey-1.jpg" alt="Kopi Gayo Honey">
+                <img src="assets/products/gayo-honey-2.jpg" alt="Kopi Gayo Honey">
+                <img src="assets/products/gayo-honey-3.jpg" alt="Kopi Gayo Honey">
+            </div>
+        </div>
+
+        <div class="product-info">
+            <h1>Gayo Honey Process</h1>
+            <p class="origin">Aceh, Indonesia</p>
+            <div class="rating">★★★★★ (24 reviews)</div>
+            
+            <div class="tasting-wheel">
+                <h3>Profil Rasa</h3>
+                <div class="wheel-container">
+                    <canvas id="tastingWheel" width="300" height="300"></canvas>
+                </div>
+            </div>
+
+            <div class="product-description">
+                <p>Kopi dengan proses honey dari dataran tinggi Gayo menawarkan keseimbangan sempurna antara rasa buah tropis yang manis dan keasaman yang cerah. Dengan karakteristik utama rasa mangga matang, madu, dan sentuhan coklat gelap, kopi ini sangat cocok untuk penyeduhan manual seperti V60 atau Aeropress.</p>
+            </div>
+
+            <div class="product-details">
+                <h3>Detail Produk</h3>
+                <ul>
+                    <li><strong>Ketinggian:</strong> 1,200 - 1,400 MDPL</li>
+                    <li><strong>Varietas:</strong> Ateng Super</li>
+                    <li><strong>Proses:</strong> Honey (Semi-Washed)</li>
+                    <li><strong>Roast Level:</strong> Medium</li>
+                    <li><strong>Petani:</strong> Koperasi Permata Gayo</li>
+                </ul>
+            </div>
+
+            <div class="product-options">
+                <div class="option-group">
+                    <label for="size">Ukuran:</label>
+                    <select id="size">
+                        <option value="200g">200g - Rp 95.000</option>
+                        <option value="500g">500g - Rp 220.000</option>
+                        <option value="1kg">1kg - Rp 410.000</option>
+                    </select>
+                </div>
+                <div class="option-group">
+                    <label for="grind">Gilingan:</label>
+                    <select id="grind">
+                        <option value="whole">Biji Utuh</option>
+                        <option value="coarse">Giling Kasar (French Press)</option>
+                        <option value="medium">Giling Medium (Pour Over)</option>
+                        <option value="fine">Giling Halus (Espresso)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-actions">
+                <div class="quantity-selector">
+                    <button class="qty-minus">-</button>
+                    <input type="number" value="1" min="1" max="10">
+                    <button class="qty-plus">+</button>
+                </div>
+                <button class="btn-primary btn-add-to-cart">Tambahkan ke Keranjang</button>
+            </div>
+
+            <div class="qr-preview">
+                <img src="assets/qr-sample.png" alt="QR Code Preview">
+                <p>Setiap kemasan dilengkapi QR code untuk melacak asal kopi Anda</p>
+            </div>
+        </div>
+
+        <section class="farmer-story">
+            <h2>Kenali Petani Anda</h2>
+            <div class="farmer-profile">
+                <img src="assets/farmers/gayo-farmer.jpg" alt="Petani Gayo">
+                <div class="farmer-bio">
+                    <h3>Pak Darman</h3>
+                    <p>"Kami telah menanam kopi secara turun-temurun di lereng Gunung Gayo. Dengan dukungan dari Nusantara Roastworks, kami bisa meningkatkan kualitas panen dan mendapatkan harga yang lebih baik untuk kerja keras kami."</p>
+                    <a href="#" class="btn-text">Baca Cerita Lengkap →</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="brewing-guide">
+            <h2>Panduan Penyeduhan</h2>
+            <div class="brewing-methods">
+                <div class="method">
+                    <h3>V60</h3>
+                    <ul>
+                        <li>Rasio: 1:16</li>
+                        <li>Suhu air: 92°C</li>
+                        <li>Waktu ekstraksi: 2:30 menit</li>
+                    </ul>
+                </div>
+                <div class="method">
+                    <h3>Aeropress</h3>
+                    <ul>
+                        <li>Rasio: 1:12</li>
+                        <li>Suhu air: 88°C</li>
+                        <li>Waktu ekstraksi: 1:45 menit</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <!-- Same footer as index.html -->
+    </footer>
+
+    <script src="js/product-detail.js"></script>
+</body>
+</html>
